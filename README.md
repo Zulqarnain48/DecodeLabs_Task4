@@ -33,13 +33,15 @@ This project uses **Python 3** and standard data science packages:
 
 # How to run this project
 
--Step 1: Download zip file from github.
+- Step 1: Download zip file from github.
 
--Step 2: Go to Google colab.
+- Step 2: Go to Google colab.
 
--Step 3: Import the DecodeLabs Task4 file/Notebook.
+- Step 3: Move Dataset to drive and mount it.
 
--Step 4: Output will generated.
+- Step 4: Import the DecodeLabs Task4 file/Notebook.
+
+- Step 5: Run the Notebook.
 
 # Author
 
